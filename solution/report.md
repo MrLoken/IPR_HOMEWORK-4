@@ -17,11 +17,15 @@
 - внутренний IP 10.44.0.11
 - внешний IP 89.169.144.72 на момент подключения
 
+![сеть и подсеть](evidence/network.png)
+
 SSH разрешён только с указанного IP
 
 с SSH сначала были проблемы из-за VPN и ключа, в итоге подключился и выполнил hostname и ip -brief address
 
 15 декабря восстановил доступ к hw4-admin через cloud-init, после этого подключился по SSH с MacBook. hostname выдал hw4-admin, интерфейс eth0 UP с адресом 10.44.0.11/24
+
+![вход по SSH](evidence/ssh-entry.png)
 
 ![проверка SSH](evidence/ssh-check.webp)
 
