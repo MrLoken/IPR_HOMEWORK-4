@@ -1,0 +1,13 @@
+#cloud-config
+write_files:
+  - path: /opt/hw4/server.py
+    permissions: '0644'
+    encoding: b64
+    content: ${server}
+  - path: /etc/systemd/system/hw4-web.service
+    permissions: '0644'
+    encoding: b64
+    content: ${service}
+runcmd:
+  - [systemctl, daemon-reload]
+  - [systemctl, enable, --now, hw4-web.service]
