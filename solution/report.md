@@ -72,6 +72,10 @@ Hello from hw4-web-1
 
 ![прямой доступ](evidence/blocked-access.webp)
 
+15 декабря отправил 15 запросов на публичный IP балансировщика из hw4-admin. 7 ответов пришли от hw4-web-1 и 8 от hw4-web-2
+
+![проверка балансировки](evidence/balancing.png)
+
 ## Terraform
 
 сеть, подсеть, все 3 ВМ, группы безопасности и балансировщик вместе с health checks сделал через Terraform
