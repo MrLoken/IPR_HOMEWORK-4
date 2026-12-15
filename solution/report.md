@@ -96,6 +96,10 @@ Hello from hw4-web-1
 
 ![балансировщик](evidence/balancer.webp)
 
+в проверках состояния балансировщика обе целевые ВМ 10.44.0.13 и 10.44.0.18 из hw4-subnet-a имеют статус HEALTHY
+
+![состояние бэкендов](evidence/health-status.png)
+
 ## Terraform
 
 сеть, подсеть, все 3 ВМ, группы безопасности и балансировщик вместе с health checks сделал через Terraform
