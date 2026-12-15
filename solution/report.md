@@ -76,6 +76,10 @@ Hello from hw4-web-1
 
 ![проверка балансировки](evidence/balancing.png)
 
+15 декабря подключился к hw4-web-2 через hw4-admin и остановил сервис командой sudo systemctl stop hw4-web. проверка is-active показала inactive
+
+![остановка HTTP сервиса](evidence/service-stop.png)
+
 ## Terraform
 
 сеть, подсеть, все 3 ВМ, группы безопасности и балансировщик вместе с health checks сделал через Terraform
