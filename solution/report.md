@@ -92,6 +92,10 @@ Hello from hw4-web-1
 
 ![восстановление балансировки](evidence/recovery.png)
 
+балансировщик hw4-lb в статусе Active, публичный IP 51.250.86.77, сеть hw4-network
+
+![балансировщик](evidence/balancer.webp)
+
 ## Terraform
 
 сеть, подсеть, все 3 ВМ, группы безопасности и балансировщик вместе с health checks сделал через Terraform
