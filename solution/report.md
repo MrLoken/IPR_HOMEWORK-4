@@ -80,6 +80,10 @@ Hello from hw4-web-1
 
 ![остановка HTTP сервиса](evidence/service-stop.png)
 
+после остановки сервиса на hw4-web-2 отправил 10 запросов через балансировщик из hw4-admin. на все 10 ответила hw4-web-1
+
+![проверка после остановки сервиса](evidence/failover.png)
+
 ## Terraform
 
 сеть, подсеть, все 3 ВМ, группы безопасности и балансировщик вместе с health checks сделал через Terraform
